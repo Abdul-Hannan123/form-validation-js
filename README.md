@@ -19,4 +19,4 @@
 
 
 
-he'll love you toooooooooooooooo x have a great time in London today and hope you are
+he'll love you toooooooooooooooo x have a great time in London today
