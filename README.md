@@ -16,7 +16,3 @@
 ---
 
 # Improvements in code 
-
-
-
-he'll love you toooooooooooooooo x have
