@@ -4,6 +4,23 @@ A responsive and interactive **Form Validation App** built using HTML, CSS, and 
 
 ---
 
+## 🚀 Features
+
+- 👤 Full Name Validation
+- 📞 Phone Number Validation
+- 📧 Email Address Validation
+- ✍️ Message Validation
+- ✅ Green checkmark for valid input
+- ❌ Error messages for invalid or empty fields
+- 🔢 Real-time message character counter
+- 📏 Minimum character requirement for the message
+- 🚫 Prevents form submission when errors are found
+- 🎉 Allows form submission when all fields are valid
+- 🎨 Clean and modern user interface
+- 📱 Responsive design for different screen sizes
+
+---
+
 ## Screenshots
 
 ### 1. All errors shown
@@ -16,7 +33,3 @@ A responsive and interactive **Form Validation App** built using HTML, CSS, and 
 <img width="958" height="413" alt="3rd" src="https://github.com/user-attachments/assets/626508d5-4049-45fb-8ed0-0612703f3115" />
 
 ---
-
-# Improvements in code 
-
-https://www.facebook.com/stories/122093743497486156/UzpfSVNDOjQ1ODU2OTgyOTE2OTQ0MTQ=/?
