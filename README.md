@@ -37,9 +37,7 @@ A responsive and interactive **Form Validation App** built using HTML, CSS, and 
 4. Write your message in the message field.
 5. The form checks the entered information and displays a green checkmark when a field is valid.
 6. If a field is empty or contains invalid information, an error message appears.
-7. The message field also counts characters and displays how many more characters are required.
-8. Click the Submit button after completing all fields.
-9. The form submits only when all validation checks pass.
+
 
 ---
 
