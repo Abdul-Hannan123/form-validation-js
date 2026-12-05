@@ -55,3 +55,19 @@ A responsive and interactive **Form Validation App** built using HTML, CSS, and 
 9. The form submits only when all validation checks pass.
 
 ---
+
+## 🎯 What I Learned
+
+- DOM Manipulation
+- JavaScript Event Handling
+- Form Validation
+- Regular Expressions (RegEx)
+- Input Validation
+- Real-Time Error Handling
+- Character Counting
+- Conditional Statements
+- Preventing Default Form Submission
+- Creating Interactive User Interfaces
+- Responsive Web Design
+
+---
