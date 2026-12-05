@@ -71,3 +71,14 @@ A responsive and interactive **Form Validation App** built using HTML, CSS, and 
 - Responsive Web Design
 
 ---
+
+## 🔮 Future Improvements
+
+- Add more form fields
+- Add password strength validation
+- Add confirm password functionality
+- Display a success popup after submission
+- Improve validation animations
+- Add better mobile responsiveness
+
+---
