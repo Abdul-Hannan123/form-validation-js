@@ -85,7 +85,7 @@ A responsive and interactive **Form Validation App** built using HTML, CSS, and 
 
 ## 👨‍💻 Author
 
-Abdul Hannan Zahid
+Abdul Hannan Zahid | BSCS Student
 
 Built with HTML, CSS, and JavaScript.
 
