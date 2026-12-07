@@ -68,7 +68,7 @@ A responsive and interactive **Form Validation App** built using HTML, CSS, and 
 - Conditional Statements
 - Preventing Default Form Submission
 - Creating Interactive User Interfaces
-
+- Responsive Web Design
 
 ---
 
