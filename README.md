@@ -1,6 +1,6 @@
 # 📝 Form Validation
 
-A responsive and interactive **Form Validation App** built using HTML, CSS, and JavaScript. This project validates user input in real time and displays success checkmarks for valid information and error messages for invalid or empty fields.
+A responsive and interactive **Form Validation App** built using HTML, CSS, and JavaScript. This project validates user input in real time and displays success checkmarks for valid information and error messages for invalid empty fields.
 
 ---
 
