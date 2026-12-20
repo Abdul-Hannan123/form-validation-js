@@ -24,8 +24,7 @@ A responsive and interactive **Form Validation App** built using HTML, CSS, and 
 ## 🛠️ Technologies Used
 
 - HTML5
-- CSS3
-- Vanilla JavaScript
+
 
 ---
 
