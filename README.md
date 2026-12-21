@@ -6,7 +6,7 @@ A responsive and interactive **Form Validation App** built using HTML, CSS, and 
 
 ## 🚀 Features
 
-- 👤 Full Name Validation
+
 - 📞 Phone Number Validation
 - 📧 Email Address Validation
 - ✍️ Message Validation
